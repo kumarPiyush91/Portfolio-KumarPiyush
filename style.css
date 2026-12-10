@@ -67,11 +67,10 @@ svg {
 }
 
 /* ---------- NAV ---------- */
-/* ---------- NAV (left buttons) ---------- */
 .nav-container {
   position: fixed;
   top: 50%;
-  left: 24px;               /* screen ke left edge se gap */
+  left: 20px;
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
@@ -85,11 +84,11 @@ svg {
   border: 1px solid #fff;
   border-radius: 5px;
   font-size: 0.9rem;
-  padding: 0.5rem 1.1rem;   /* andar ka left-right padding badha diya */
+  padding: 0.5rem 0.7em;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   cursor: pointer;
   transition: all 0.3s;
-  margin-left: 0;           /* purana -1rem hata diya */
+  margin-left: -1rem;
 }
 
 .nav:hover {
@@ -97,31 +96,31 @@ svg {
   color: #000;
 }
 
-/* ---------- SOCIALS (right links) ---------- */
+/* ---------- SOCIALS ---------- */
 .socials {
   position: fixed;
   top: 50%;
-  right: 24px;              /* screen ke right edge se gap */
+  right: 20px;
   transform: translateY(-50%);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   z-index: 100;
-  margin-right: 0;          /* purana -1rem hata diya */
+  margin-right: -1rem;
 }
 
 .socials a {
   background-color: #000;
   color: #fff;
-  width: 44px;              /* thoda bada circle */
-  height: 44px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
   cursor: pointer;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   transition: all 0.3s;
 }
 
@@ -407,28 +406,22 @@ svg {
 }
 
 /* ---------- MOBILE ---------- */
-/* ---------- MOBILE ONLY ---------- */
 @media (max-width: 480px) {
-  .nav-container {
-    left: 16px;              /* screen ke left edge se gap */
-    gap: 8px;
+  .popup-box {
+    padding: 1.1rem;
   }
 
-  .nav {
-    padding: 0.45rem 1rem;   /* button ke andar left-right padding */
-    font-size: 0.8rem;
-    margin-left: 0;
+  .popup-profile {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .nav-container {
+    left: 10px;
   }
 
   .socials {
-    right: 16px;             /* screen ke right edge se gap */
-    gap: 10px;
-    margin-right: 0;
-  }
-
-  .socials a {
-    width: 40px;
-    height: 40px;
-    font-size: 1.05rem;
+    right: 10px;
   }
 }
