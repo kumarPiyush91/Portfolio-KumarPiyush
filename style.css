@@ -307,36 +307,40 @@ svg {
 
 
 
+/* Projects Section */
 
 .proj-list {
   width: 100%;
   max-width: 100%;
   min-width: 0;
+  box-sizing: border-box;
   padding: 1rem;
   border: 1px solid #e5e5e5;
   border-radius: 12px;
-  overflow: hidden;
+  overflow-x: hidden;
 }
-
 
 .proj-item {
   width: 100%;
+  max-width: 100%;
   min-width: 0;
-  margin-bottom: 0.5rem;
+  box-sizing: border-box;
+  margin-bottom: 0.6rem;
 }
 
 .proj-item:last-child {
   margin-bottom: 0;
 }
 
-
 .proj-link {
   display: flex;
   align-items: center;
   gap: 0.8rem;
   width: 100%;
+  max-width: 100%;
   min-width: 0;
-  padding: 0.6rem 0.8rem;
+  box-sizing: border-box;
+  padding: 0.7rem;
   border: 1px solid #f0f0f0;
   border-radius: 8px;
   text-decoration: none;
@@ -346,10 +350,6 @@ svg {
 .proj-link:hover {
   background: #f5f8ff;
   border-color: #c5d5f5;
-}
-
-.proj-link:hover .proj-arrow {
-  color: #1a5fb4;
 }
 
 .proj-number {
@@ -363,8 +363,9 @@ svg {
 .proj-info {
   display: flex;
   flex-direction: column;
-  flex: 1;
-  min-width: 0;          
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .proj-title {
@@ -373,14 +374,17 @@ svg {
   font-weight: 600;
   color: #111;
   overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .proj-desc {
   display: block;
-  margin-top: 2px;
+  margin-top: 3px;
   font-size: 12px;
   color: #888;
+  line-height: 1.5;
   overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .proj-arrow {
@@ -389,6 +393,28 @@ svg {
   color: #aaa;
   transition: color 0.2s;
 }
+
+.proj-link:hover .proj-arrow {
+  color: #1a5fb4;
+}
+
+/* Mobile adjustment */
+
+@media (max-width: 480px) {
+  .proj-list {
+    padding: 0.6rem;
+  }
+
+  .proj-link {
+    gap: 0.5rem;
+    padding: 0.6rem;
+  }
+
+  .proj-desc {
+    font-size: 11px;
+  }
+}
+
 .proj-link:hover .proj-arrow {
   color: #1a5fb4;
 }
