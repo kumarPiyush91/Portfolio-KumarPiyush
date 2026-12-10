@@ -149,7 +149,7 @@ let speed = 100;
       {
         title: "ResumeMatch",
         url: "https://resumematch123.netlify.app/",
-        desc: "AI-powered resume analysis and job matching based on skills, experience, and job requirements."
+        desc: "AI-powered resume analysis and job matching."
       }
     ].map((proj, i) => `
       <div class="proj-item">
