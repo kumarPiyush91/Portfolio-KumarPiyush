@@ -122,51 +122,53 @@ let speed = 100;
     `).join("")}
   `
 },
-   projects: {
+ projects: {
   title: "Projects",
   body: `
-    ${[
-      {
-        title: "Personal BookStore",
-        url: "https://piyush-kumar.store/",
-        desc: "A solo-developed project featuring a seamless shopping experience, local cart management, and secure PayPal payment integration."
-      },
-      {
-        title: "TimeZone Converter",
-        url: "https://addons.mozilla.org/en-US/firefox/addon/time-zone-converter-tool/",
-        desc: "A lightweight Firefox timezone converter add-on and open-source contribution, built with React and TypeScript, featuring quick and accurate time conversions across different time zones."
-      },
-      {
-        title: "Realtime Wildfire Tracker",
-        url: "https://realtime-wildfire-tracker.netlify.app/",
-        desc: "Collaborated with a team to build a real-time wildfire tracking application using the NASA EONET API to fetch and visualize global wildfire data."
-      },
-      {
-        title: "Funny Error Excuse",
-        url: "https://www.npmjs.com/package/funny-error-excuse",
-        desc: "Developed an npm package that generates humorous excuses for coding errors, displayed directly in the terminal and browser console."
-      },
-      {
-        title: "ResumeMatch",
-        url: "https://resumematch123.netlify.app/",
-        desc: "AI-powered resume analysis and job matching."
-      }
-    ].map((proj, i) => `
-      <div class="proj-item">
-        <a href="${proj.url}" class="proj-link" target="_blank" rel="noopener noreferrer">
-          <span class="proj-number">0${i + 1}</span>
-          <div class="proj-info">
-            <span class="proj-title">${proj.title}</span>
-            <span class="proj-desc">${proj.desc}</span>
-          </div>
-          <span class="proj-arrow">↗</span>
-        </a>
-      </div>
-    `).join("")}
+    <div class="proj-list">
+      ${[
+        {
+          title: "Personal BookStore",
+          url: "https://piyush-kumar.store/",
+          desc: "A solo-developed project featuring a seamless shopping experience, local cart management, and secure PayPal payment integration."
+        },
+        {
+          title: "TimeZone Converter",
+          url: "https://addons.mozilla.org/en-US/firefox/addon/time-zone-converter-tool/",
+          desc: "A lightweight Firefox timezone converter add-on and open-source contribution, built with React and TypeScript, featuring quick and accurate time conversions across different time zones."
+        },
+        {
+          title: "Realtime Wildfire Tracker",
+          url: "https://realtime-wildfire-tracker.netlify.app/",
+          desc: "Collaborated with a team to build a real-time wildfire tracking application using the NASA EONET API to fetch and visualize global wildfire data."
+        },
+        {
+          title: "Funny Error Excuse",
+          url: "https://www.npmjs.com/package/funny-error-excuse",
+          desc: "Developed an npm package that generates humorous excuses for coding errors, displayed directly in the terminal and browser console."
+        },
+        {
+          title: "ResumeMatch",
+          url: "https://resumematch123.netlify.app/",
+          desc: "AI-powered resume analysis and job matching."
+        }
+      ].map((proj, i) => `
+        <div class="proj-item">
+          <a href="${proj.url}" class="proj-link" target="_blank" rel="noopener noreferrer">
+            <span class="proj-number">0${i + 1}</span>
+            <div class="proj-info">
+              <span class="proj-title">${proj.title}</span>
+              <span class="proj-desc">${proj.desc}</span>
+            </div>
+            <span class="proj-arrow">↗</span>
+          </a>
+        </div>
+      `).join("")}
+    </div>
   `
 },
    
-  };
+  
 
   function openPopup(key) {
     const data = popupData[key];
