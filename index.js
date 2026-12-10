@@ -129,27 +129,27 @@ let speed = 100;
       {
         title: "Personal BookStore",
         url: "https://piyush-kumar.store/",
-        desc: "With Secure PayPal payment integration"
+        desc: "A solo-developed project featuring a seamless shopping experience, local cart management, and secure PayPal payment integration."
       },
       {
         title: "TimeZone Converter",
         url: "https://addons.mozilla.org/en-US/firefox/addon/time-zone-converter-tool/",
-        desc: "Firefox AddOn"
+        desc: "A lightweight Firefox timezone converter add-on and open-source contribution, built with React and TypeScript, featuring quick and accurate time conversions across different time zones."
       },
       {
         title: "Realtime Wildfire Tracker",
         url: "https://realtime-wildfire-tracker.netlify.app/",
-        desc: "Used NASA EONET API to fetch real-time wildfires data globally"
+        desc: "Collaborated with a team to build a real-time wildfire tracking application using the NASA EONET API to fetch and visualize global wildfire data."
       },
       {
         title: "Funny Error Excuse",
         url: "https://www.npmjs.com/package/funny-error-excuse",
-        desc: "npm Package"
+        desc: "Developed an npm package that generates humorous excuses for coding errors, displayed directly in the terminal and browser console."
       },
       {
         title: "ResumeMatch",
         url: "https://resumematch123.netlify.app/",
-        desc: "AI-Powered Job Matching"
+        desc: "Uses AI to analyze resumes, match candidate skills with job descriptions, and identify relevant job opportunities based on experience and qualifications."
       }
     ].map((proj, i) => `
       <div class="proj-item">
