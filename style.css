@@ -406,6 +406,7 @@ svg {
 }
 
 /* ---------- MOBILE ---------- */
+
 @media (max-width: 480px) {
   .popup-box {
     padding: 1.1rem;
@@ -420,6 +421,33 @@ svg {
   .nav-container {
     left: 10px;
   }
+
+  /* Navigation buttons */
+  .nav {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.85rem;
+  }
+
+  /* Social media links */
+  .socials {
+    right: 10px;
+    margin-right: 0;
+    gap: 12px;
+  }
+
+  .socials a {
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
+
+  /* Other buttons */
+  .btn {
+    padding: 0.65rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+
 
   .socials {
     right: 10px;
