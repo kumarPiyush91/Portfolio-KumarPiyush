@@ -407,9 +407,15 @@ svg {
 
 /* ---------- MOBILE ---------- */
 
+
 @media (max-width: 480px) {
+
+  /* Popup */
   .popup-box {
     padding: 1.1rem;
+    width: 85%;
+    max-height: 80%;
+    box-sizing: border-box;
   }
 
   .popup-profile {
@@ -418,17 +424,21 @@ svg {
     text-align: center;
   }
 
+  /* Navigation */
   .nav-container {
     left: 10px;
+    gap: 12px;
   }
 
-  /* Navigation buttons */
   .nav {
-    padding: 0.65rem 0.9rem;
+    padding: 12px 16px !important;
     font-size: 0.85rem;
+    margin-left: 0;
+    box-sizing: border-box;
+    min-height: 44px;
   }
 
-  /* Social media links */
+  /* Social Links */
   .socials {
     right: 10px;
     margin-right: 0;
@@ -441,15 +451,30 @@ svg {
     font-size: 1.2rem;
   }
 
-  /* Other buttons */
+  /* Buttons */
   .btn {
-    padding: 0.65rem 1rem;
-    font-size: 0.85rem;
+    padding: 12px 18px !important;
+    min-height: 44px;
+    font-size: 14px;
+    box-sizing: border-box;
   }
-}
 
+  .btn_works {
+    padding: 12px 18px !important;
+    left: 90px;
+  }
 
-  .socials {
-    right: 10px;
+  /* Project Section */
+  .proj-list {
+    padding: 0.6rem;
+  }
+
+  .proj-link {
+    gap: 0.5rem;
+    padding: 0.6rem;
+  }
+
+  .proj-desc {
+    font-size: 11px;
   }
 }
