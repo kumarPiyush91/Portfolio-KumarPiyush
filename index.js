@@ -63,8 +63,9 @@ let speed = 100;
         
       },
       {
-        degree: "University Graduate",
+        degree: "Degree",
         university: "Vinoba Bhave University, India",
+        field: "University Graduate",
         year: "2016 – 2019",
         
       },
