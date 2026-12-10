@@ -10,7 +10,7 @@ let speed = 100;
       <div class="popup-profile">
         <img src="profile.jpg" alt="Piyush Kumar" class="profile-pic" />
         <div class="profile-info">
-          <p>I am Piyush Kumar, a self-taught software engineer and <b>Author</b> with over 5 years of experience in software development. I have authored 10 books that have been published globally. I am passionate about coding, writing, and sharing knowledge. I actively contribute to open-source platforms and enjoy simplifying complex ideas into concepts that are easy to understand.</p>
+          <p>I am Piyush Kumar, a Frontend Developer and Author with over 5 years of experience in software development. I have authored 10 books published globally. I am passionate about building software, exploring new technologies, writing, and sharing knowledge. I actively contribute to open-source projects and enjoy breaking down complex technical concepts into simple, easy-to-understand ideas.</p>
         </div>
       </div>
     `
@@ -21,7 +21,11 @@ let speed = 100;
     ${[
       {
         category: "Frontend",
-        items: ["HTML", "CSS", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "React", "Next.js"]
+        items: ["HTML", "JavaScript (ES6+)", "TypeScript", "React", "Next.js"]
+      },
+      {
+        category: "Styling & UI",
+        items: ["Tailwind CSS", "Responsive Design", "Figma (design-to-code)", "Component-Driven Development"]
       },
       {
         category: "State & Data",
@@ -32,9 +36,10 @@ let speed = 100;
         category: "Performance & Accessibility",
         items: ["WCAG Guidelines", "Lighthouse Audits", "Code Splitting", "Lazy Loading"]
       },
+    
       {
-        category: "Tools",
-        items: ["Git", "Vite", "CI/CD", "AWS", "Chrome DevTools", "npm"]
+        category: "Tools & Testing",
+        items: ["Jest", "React Testing Library", "Git", "Vite", "CI/CD", "AWS", "Chrome DevTools", "npm"]
       },
     
      
@@ -58,8 +63,7 @@ let speed = 100;
         
       },
       {
-        degree: "Degree",
-        field: "History (Honors)",
+        degree: "University Graduate",
         university: "Vinoba Bhave University, India",
         year: "2016 – 2019",
         
