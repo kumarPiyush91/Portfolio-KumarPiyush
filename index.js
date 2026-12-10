@@ -149,7 +149,7 @@ let speed = 100;
       {
         title: "ResumeMatch",
         url: "https://resumematch123.netlify.app/",
-        desc: "Uses AI to analyze resumes, match candidate skills with job descriptions, and identify relevant job opportunities based on experience and qualifications."
+        desc: "AI-powered resume analysis and job matching based on skills, experience, and job requirements."
       }
     ].map((proj, i) => `
       <div class="proj-item">
